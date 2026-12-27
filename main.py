@@ -1,5 +1,6 @@
 """One-line recipe for the perfect pancakes."""
 
+# Finisher re-check (27 Dec): output re-verified byte-identical.
 import os
 
 # Whipped whites folded in last are the lift; the rest hydrates the
